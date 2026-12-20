@@ -1,0 +1,16 @@
+{
+  "itemGroup.chronorelics": "Chrono Relics",
+  "item.chronorelics.chrono_core": "Chrono Core",
+  "item.chronorelics.pocket_sundial": "Pocket Sundial",
+  "item.chronorelics.rewind_watch": "Rewind Watch",
+  "tooltip.chronorelics.pocket_sundial.1": "Right-click to freeze hostile mobs within 8 blocks for 5 seconds.",
+  "tooltip.chronorelics.pocket_sundial.2": "Cooldown: 30 seconds. Bosses are immune.",
+  "tooltip.chronorelics.rewind_watch.1": "Right-click to set an anchor, right-click again within 15 seconds to rewind.",
+  "tooltip.chronorelics.rewind_watch.2": "Restores position, health and hunger. Cooldown: 45 seconds.",
+  "message.chronorelics.sundial": "Time stands still... (%s frozen)",
+  "message.chronorelics.cooldown": "Recharging: %s s",
+  "message.chronorelics.anchor_set": "Anchor set. Right-click again within 15 seconds to rewind.",
+  "message.chronorelics.anchor_faded": "The anchor has faded.",
+  "message.chronorelics.anchor_blocked": "The anchor is blocked or its dimension is gone.",
+  "message.chronorelics.rewound": "Time rewinds..."
+}
